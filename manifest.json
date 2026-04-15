@@ -1,0 +1,8 @@
+{
+  "name": "Orbit Expense Tracker",
+  "short_name": "Orbit",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#000",
+  "theme_color": "#00ffc3"
+}
